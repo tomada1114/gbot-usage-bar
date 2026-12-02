@@ -56,7 +56,7 @@ foundational implementation, the review fallback, a CI failure that
 survived two attempts, and design decisions; `scout` for read-only research that
 changes no files; `worker` for tool-free drafting from a complete brief ([cost-discipline.md](references/cost-discipline.md#model-tiers)).
 **Reuse before respawn:** a resume or next repair attempt goes to the same agent via
-`SendMessage` while reachable. Codex CLI has no tiers or `SendMessage`: run it inline.
+`SendMessage` while reachable.
 
 Everything generated lives under `<runstate>` =
 `${AGENT_SKILL_STATE_DIR:-$HOME/.local/state/agent-skills}/shipping-issues/<owner>__<repo>/`,
@@ -137,7 +137,7 @@ Once the new head commit shows among the PR's runs, watch it with output redirec
 `ci_watch.sh <pr> --timeout 1800` with `run_in_background` and wait for its completion
 notification -- never a hand-rolled sleep/poll loop -- or in the foreground with
 `--timeout 540` or less, re-run on `TIMEOUT`
-([pr-ci-merge.md](references/pr-ci-merge.md#6-ci-to-green), Codex CLI included).
+([pr-ci-merge.md](references/pr-ci-merge.md#6-ci-to-green)).
 `FAIL` -> [agents/ci-repair.md](references/agents/ci-repair.md), 3 attempts at most.
 Anything else -> [recovery.md](references/recovery.md#no_checks-error-timeout-and-other-non-verdicts).
 `PASS` -> step 7 in the same turn.
