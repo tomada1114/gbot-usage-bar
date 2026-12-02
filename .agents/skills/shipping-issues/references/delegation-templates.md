@@ -46,8 +46,6 @@ of implementation still runs one PR at a time in the parent.
 `subagent_type` -- `executor`, `architect`, `scout`, or `worker` -- never a bare `model`,
 which keeps the model but loses the tier's effort and instructions. Which step
 takes which tier, and why: [cost-discipline.md](cost-discipline.md#model-tiers).
-Under Codex CLI, which has neither the tiers nor `SendMessage`, read the prompt
-body below as the brief for doing that step inline in the main session.
 
 ## Standing prohibitions for every spawn
 
@@ -93,7 +91,7 @@ still has to clear the repository's own viability gate before any of it runs.
 
 Prompt body: [references/agents/priority-research.md](agents/priority-research.md).
 Fill its `{brace}` placeholders from the current repo and run count, then
-spawn it as `architect`.
+spawn it as `executor`.
 
 ## Implementation (step 3)
 
